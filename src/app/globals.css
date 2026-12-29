@@ -207,6 +207,13 @@
   color: rgba(255, 255, 255, 0.72);
 }
 
+.workshop-gallery-footnote {
+  margin-top: 1.25rem;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
 /* Header */
 .site-header {
   position: fixed;

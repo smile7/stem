@@ -59,18 +59,18 @@ export function SitePage({ dict }: { dict: SiteDictionary }) {
 
           <div className="container hero-content">
             <div className="hero-top-row">
-              <div className="hero-logo-plate">
+              {/* <div className="hero-logo-plate">
                 <img
                   src="/stem-logo.svg"
                   alt="STEM"
                   width={112}
                   height={26}
                 />
-              </div>
-              <span className="hero-badge">
+              </div> */}
+              {/* <span className="hero-badge">
                 <span className="hero-badge-dot" aria-hidden="true" />
                 {dict.hero.badge}
-              </span>
+              </span> */}
             </div>
 
             <h1 id="hero-heading" className="hero-title">
@@ -185,6 +185,11 @@ export function SitePage({ dict }: { dict: SiteDictionary }) {
             </h2>
             <p className="section-subtitle">{dict.workshop.subtitle}</p>
             <WorkshopGallery dict={dict} />
+            {dict.workshop.galleryFootnote ? (
+              <p className="section-subtitle workshop-gallery-footnote">
+                {dict.workshop.galleryFootnote}
+              </p>
+            ) : null}
           </div>
         </section>
 
